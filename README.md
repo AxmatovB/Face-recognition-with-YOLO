@@ -255,6 +255,7 @@ The new run appears in `runs/detect/<name>/`. Use it with `python detecter.py --
 ├── train.py                 # Training script
 ├── data.yaml                # Dataset config (relative paths)
 ├── requirements.txt
+├── .gitignore               # Ignores natija/, datasets/ and base weights
 ├── assets/                  # Images used in this README
 ├── runs/detect/
 │   ├── train/               # Earlier yolov8s experiment (no weights saved)
