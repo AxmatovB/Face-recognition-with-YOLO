@@ -1,5 +1,10 @@
-train: /home/axmatov/Desktop/AI/images/train
-val: /home/axmatov/Desktop/AI/images/val
+# Dataset config for train.py / `yolo train`.
+# Paths are relative to `path`. Put your images and YOLO-format labels like this:
+#   datasets/person/images/train/*.jpg   datasets/person/labels/train/*.txt
+#   datasets/person/images/val/*.jpg     datasets/person/labels/val/*.txt
+path: datasets/person
+train: images/train
+val: images/val
 
 nc: 1
 names: ['person']

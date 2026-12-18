@@ -1,0 +1,12 @@
+# Output of detecter.py
+natija/
+
+# Datasets and downloaded base weights
+datasets/
+yolov8*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
